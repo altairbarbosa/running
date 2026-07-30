@@ -50,7 +50,7 @@ services:
       VITE_DEV_API_PROXY: http://web
       CHOKIDAR_USEPOLLING: "true"
     ports:
-      - "5174:5174"
+      - "${FRONTEND_PORT:-8002}:5174"
     depends_on:
       - web
 
